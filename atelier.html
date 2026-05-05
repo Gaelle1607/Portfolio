@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Ateliers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div>PIDOUX Gaelle</div>
+    <div>
+        <a href="index.html" class="nav-link">Présentation</a>
+        <a href="competence.html" class="nav-link">Compétences</a>
+        <a href="atelier.html" class="nav-link active">Ateliers</a>
+        <a href="veille.html" class="nav-link">Veille</a>
+        <a href="stage.html" class="nav-link">Stage</a>
+        <a href="certifications.html" class="nav-link">Certifications</a>
+    </div>
+</div>
+
+<div class="container">
+    <div class="section-label">Travaux pratiques</div>
+    <h1>Ateliers Professionalisant</h1>
+
+    <!-- ===== ATELIER 1 : ANALYSE DE BESOIN / RÉSEAU ===== -->
+    <div class="Experience_professionnelles fade-in">
+        <div class="date">Atelier 1 — Réseau & Infrastructure</div>
+        <div class="description">
+            <h3>Analyse de besoin — Réseau scolaire multi-sites</h3>
+            <p>Conception et déploiement d'une infrastructure réseau pour deux écoles (maternelle et élémentaire) et un réseau enseignant, avec gestion des services, domaines et droits utilisateurs.</p>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Besoins identifiés</div>
+            <ul class="task-list">
+                <li>Création de 3 réseaux : école maternelle, école élémentaire et réseau enseignant</li>
+                <li>Relier les réseaux maternelle et élémentaire sur un premier routeur</li>
+                <li>Relier le réseau enseignant sur un second routeur, puis connecter les deux routeurs entre eux</li>
+                <li>Création de 3 serveurs DHCP distribuant une configuration TCP/IP à tous les postes</li>
+                <li>Configuration du serveur : domaine, comptes utilisateurs, répertoires personnels</li>
+                <li>Création d'un répertoire commun par classe et d'un répertoire commun enseignants</li>
+                <li>Accès professeur à tous les répertoires communs</li>
+                <li>Interdiction de l'invite de commande pour tous les utilisateurs</li>
+                <li>Configuration des tables de routage des 2 routeurs</li>
+            </ul>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Plan d'adressage réseau</div>
+            <ul class="task-list">
+                <li>École élémentaire — <span style="color: var(--primary); font-family: monospace;">192.168.10.0 / 255.255.255.0</span></li>
+                <li>École maternelle — <span style="color: var(--primary); font-family: monospace;">192.168.20.0 / 255.255.255.0</span></li>
+                <li>Réseau enseignant — <span style="color: var(--primary); font-family: monospace;">192.168.1.0 / 255.255.255.0</span></li>
+                <li>Liaison série inter-routeurs — adressage de classe B</li>
+            </ul>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Architecture</div>
+            <ul class="task-list">
+                <li>Switch maternelle + switch élémentaire → Routeur 1</li>
+                <li>Switch enseignant → Routeur 2</li>
+                <li>Routeur 1 ↔ Routeur 2 (liaison série, classe B)</li>
+                <li>Configuration des tables de routage sur chaque routeur</li>
+            </ul>
+        </div>
+
+        <div class="tech-stack">
+            <span class="tech-tag">TCP/IP</span>
+            <span class="tech-tag">DHCP</span>
+            <span class="tech-tag">Routage</span>
+            <span class="tech-tag">Active Directory</span>
+            <span class="tech-tag">VLAN</span>
+            <span class="tech-tag">Windows Server</span>
+        </div>
+    </div>
+
+    <!-- ===== ATELIER 2 : PROJET DE GROUPE — RAPIDO BURGER ===== -->
+    <div class="Experience_professionnelles fade-in">
+        <div class="date">Atelier 2 — Projet Web</div>
+        <div class="description">
+            <h3>Rapido Burger</h3>
+            <p>Projet de groupe : conception et développement d'un site de livraison de repas à domicile. Travail en équipe de 4 avec planification via diagramme de Gantt, maquettage et répartition des tâches par membre.</p>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Mes tâches (Gaelle)</div>
+            <ul class="task-list">
+                <li>Participation à la création des diagrammes de Gantt prévisionnel et final</li>
+                <li>Réalisation du schéma de navigation du site</li>
+                <li>Conception du schéma et des liens entre les tables de la base de données</li>
+                <li>Création de la page Panier en HTML puis intégration de PHP pour récupérer les choix du menu</li>
+                <li>Création des tables de la base de données avec Thibault</li>
+                <li>Objectif : relier la page panier à la BDD pour afficher les articles choisis et calculer le prix total</li>
+            </ul>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Répartition de l'équipe</div>
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">Gaelle</strong> — Page Panier, schéma de navigation, schéma BDD, Gantt</li>
+                <li><strong style="color: var(--primary);">Clayton</strong> — Page d'accueil (parallax, logo, navbar), page Contact, page Mentions légales</li>
+                <li><strong style="color: var(--primary);">Thibault</strong> — Page Menu (choix burger + boisson, envoi vers panier via BDD)</li>
+                <li><strong style="color: var(--primary);">Killian</strong> — Pages Paiement (informations livraison, données bancaires, confirmation)</li>
+            </ul>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Pages du site</div>
+            <ul class="task-list">
+                <li>Accueil, Contact, Mentions légales, Menu, Panier, Paiement, Confirmation de commande</li>
+                <li>Avis clients avec système de notation par étoiles</li>
+                <li>Affichage des horaires d'ouverture</li>
+                <li>Logo et charte CSS globale</li>
+            </ul>
+        </div>
+
+        <div class="tech-stack">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">PHP</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">Canva</span>
+            <span class="tech-tag">Gantt</span>
+        </div>
+    </div>
+
+    <!-- ===== ATELIER 3 : PROJET TELLIS — MARCHÉ FERMIER ===== -->
+    <div class="Experience_professionnelles fade-in">
+        <div class="date">Atelier 3 — Projet Web</div>
+        <div class="description">
+            <h3>Tellis, gestion de placements sur un marché fermier</h3>
+            <p>Projet de groupe : conception d'un site web permettant à des producteurs de réserver des emplacements sur un marché fermier, avec deux espaces distincts — commerçant et gestionnaire. Mise en ligne via IONOS et FileZilla.</p>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Ma tâche (Gaelle)</div>
+            <ul class="task-list">
+                <li>Conception du MCD (Modèle Conceptuel de Données) — structure de la base de données</li>
+                <li>Modélisation des relations entre utilisateurs, emplacements et jours de marché</li>
+            </ul>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Fonctionnalités du site</div>
+            <ul class="task-list">
+                <li>Page d'accueil avec connexion et inscription des producteurs</li>
+                <li>Espace commerçant : voir les jours disponibles et gérer ses réservations d'emplacement</li>
+                <li>Espace gestionnaire : créer, modifier et supprimer des jours de marché, attribuer des emplacements</li>
+                <li>Sélection de 1 ou 2 emplacements par producteur sur les jours disponibles</li>
+                <li>Site responsive, conforme RGPD</li>
+            </ul>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Répartition de l'équipe</div>
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">Gaëlle</strong> — Conception du MCD</li>
+                <li><strong style="color: var(--primary);">Thomas</strong> — Maquettes des pages</li>
+                <li><strong style="color: var(--primary);">Rayan</strong> — Diagramme de cas d'utilisation</li>
+                <li><strong style="color: var(--primary);">Maxence</strong> — Cahier des charges détaillé</li>
+            </ul>
+        </div>
+
+        <div class="tech-stack">
+            <span class="tech-tag">PHP</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">phpMyAdmin</span>
+            <span class="tech-tag">FileZilla</span>
+            <span class="tech-tag">IONOS</span>
+            <span class="tech-tag">GitHub</span>
+            <span class="tech-tag">Trello</span>
+        </div>
+    </div>
+
+    <!-- ===== ATELIER 4 : LABORATOIRE LBC — PROJET COMPLET ===== -->
+    <div class="Experience_professionnelles fade-in">
+        <div class="date">Atelier 4 — API REST, Application Web & Mobile</div>
+        <div class="description">
+            <h3>Laboratoire LBC — Gestion des visites médicales + extension mobile</h3>
+            <p>Projet en deux phases : développement d'une application web PHP/MVC de gestion des visites de praticiens, puis extension du système via une API REST Symfony sécurisée et une application Android — permettant aux visiteurs médicaux d'accéder à leurs données depuis le terrain.</p>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Phase 1 — Application web (PHP/MVC)</div>
+            <ul class="task-list">
+                <li>Connexion avec 3 profils distincts : administrateur, visiteur, responsable</li>
+                <li>Tableau de bord : visites du jour, praticiens répertoriés, médicaments disponibles</li>
+                <li>Gestion des visites : création, compte rendu PDF, association d'échantillons</li>
+                <li>Gestion des praticiens, médicaments et stocks d'échantillons</li>
+                <li>Historique et rapports filtrables par praticien, médicament ou date</li>
+                <li>Site déployé sur <span style="color: var(--primary); font-family: monospace;">gr05.sio-cholet.fr</span></li>
+            </ul>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Tests unitaires — Phase 1</div>
+            <ul class="task-list">
+                <li><span style="color: var(--primary); font-family: monospace;">PraticiensTest.php</span> — praticiens de la même région qu'un visiteur donné</li>
+                <li><span style="color: var(--primary); font-family: monospace;">ProfilsTest.php</span> — récupération correcte des profils admin, visiteur, responsable</li>
+                <li><span style="color: var(--primary); font-family: monospace;">VisitesTest.php</span> — nombre total de visites exact (6 attendues)</li>
+                <li><span style="color: var(--primary); font-family: monospace;">VisitesVisiteursTest.php</span> — détails d'une visite, visites d'un visiteur, échantillons associés</li>
+                <li><span style="color: var(--primary); font-family: monospace;">TestRunner.php</span> — orchestration via <code style="color: var(--primary);">assertEqual()</code> et <code style="color: var(--primary);">report()</code></li>
+            </ul>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Phase 2 — Extension API REST (Symfony) & Android</div>
+            <ul class="task-list">
+                <li>API publique : liste des visites avec recherche, téléchargement de comptes rendus PDF</li>
+                <li>Authentification par token <span style="color: var(--primary); font-family: monospace;">Bearer JWT</span> — routes protégées : CRUD visites, génération PDF</li>
+                <li>18 scénarios de tests Postman (connexion, inscription, CRUD, codes HTTP 200/201/400/401/403/404/409)</li>
+                <li>Application Android (MVVM / Retrofit2) — token stocké en AES-256, synchronisation temps réel</li>
+                <li>Écrans Android : connexion, mes visites, détail, ajout/modification, profil, génération PDF</li>
+            </ul>
+        </div>
+
+        <div class="tech-stack">
+            <span class="tech-tag">PHP / MVC</span>
+            <span class="tech-tag">Symfony</span>
+            <span class="tech-tag">API REST</span>
+            <span class="tech-tag">JWT</span>
+            <span class="tech-tag">Android</span>
+            <span class="tech-tag">Retrofit2</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">Postman</span>
+            <span class="tech-tag">PHPUnit</span>
+            <span class="tech-tag">Figma</span>
+            <span class="tech-tag">Trello</span>
+        </div>
+    </div>
+
+    <!-- ===== ATELIER 5 : VOISINS CONNECTÉS — INTERFACE GESTIONNAIRE (WEB) ===== -->
+    <div class="Experience_professionnelles fade-in">
+        <div class="date">Atelier 5 — Application Web (Interface Gestionnaire)</div>
+        <div class="description">
+            <h3>VoisinsConnectés, interface gestionnaire</h3>
+            <p>Développement de l'interface web destinée aux gestionnaires de la plateforme VoisinsConnectés — un réseau de services de proximité entre voisins. L'interface permet de gérer les forfaits, les publications, les adhésions et les demandes, entièrement connectée à une API REST.</p>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Pages développées</div>
+            <ul class="task-list">
+                <li>Connexion et inscription</li>
+                <li>Tableau de bord : vue globale de l'activité (forfaits, publications actives, demandes en attente)</li>
+                <li>Forfaits — CRUD complet (ajout, modification, suppression, liste)</li>
+                <li>Publications — consultation, modification, suppression, validation avant mise en ligne</li>
+                <li>Demandes d'adhésion — acceptation ou refus des inscriptions utilisateurs</li>
+                <li>Demandes de publication — validation ou refus des services proposés</li>
+            </ul>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Tests & état final — Interface web</div>
+            <ul class="task-list">
+                <li>Tests des routes Symfony (HTTP 200), tests API GET/POST/PUT/DELETE</li>
+                <li>Validation des formulaires et tests d'intégration API ↔ Symfony</li>
+                <li>Toutes les pages connectées à l'API — aucune donnée statique</li>
+                <li>CRUD complet fonctionnel, architecture propre et maintenable</li>
+            </ul>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Application Android (équipe)</div>
+            <ul class="task-list">
+                <li>Connexion avec mémorisation de session, inscription via formulaire</li>
+                <li>Écran d'accueil : barre de recherche, filtres par catégorie (Bricolage, Jardinage, Cours…), annonces récentes</li>
+                <li>Consultation des services : détails, prix, avis et notes des voisins</li>
+                <li>Publication d'une demande : titre, description, catégorie, prix</li>
+                <li>Profil et abonnement Premium (plus de publications, visibilité accrue)</li>
+                <li>Système d'avis : note sur 5 étoiles + commentaire après service rendu</li>
+                <li>Communication avec l'API via Retrofit2 — endpoints : <span style="color: var(--primary); font-family: monospace;">POST /login</span>, <span style="color: var(--primary); font-family: monospace;">POST /register</span>, <span style="color: var(--primary); font-family: monospace;">GET /annonces</span>, <span style="color: var(--primary); font-family: monospace;">POST /annonces/add</span></li>
+                <li>Navigation complète via Intents, thème visuel cohérent, internationalisation via strings.xml</li>
+            </ul>
+        </div>
+
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Répartition de l'équipe</div>
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">Gaelle</strong> — Interface web gestionnaire (Symfony/Twig) : forfaits, publications, adhésions, tableau de bord</li>
+                <li><strong style="color: var(--primary);">Équipe Android</strong> — Application mobile : connexion, annonces, demandes, profil, avis</li>
+            </ul>
+        </div>
+
+        <div class="tech-stack">
+            <span class="tech-tag">Symfony</span>
+            <span class="tech-tag">Twig</span>
+            <span class="tech-tag">API REST</span>
+            <span class="tech-tag">PHP</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">Android</span>
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">Retrofit2</span>
+            <span class="tech-tag">Gson</span>
+            <span class="tech-tag">Laragon</span>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p><a href="#">LinkedIn</a> &nbsp;·&nbsp; <a href="#">GitHub</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

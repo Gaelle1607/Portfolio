@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Veille</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div>PIDOUX Gaelle</div>
+    <div>
+        <a href="index.html" class="nav-link">Présentation</a>
+        <a href="competence.html" class="nav-link">Compétences</a>
+        <a href="atelier.html" class="nav-link">Ateliers</a>
+        <a href="veille.html" class="nav-link active">Veille</a>
+        <a href="stage.html" class="nav-link">Stage</a>
+        <a href="certifications.html" class="nav-link">Certifications</a>
+    </div>
+</div>
+
+<div class="container">
+    <div class="section-label">Veille technologique</div>
+    <h1>Intelligence Artificielle <span>Générative</span></h1>
+    <p style="max-width: 680px; margin-bottom: 40px;">
+        L'IA générative désigne les systèmes capables de produire du contenu original — texte, image, vidéo, audio — à partir de données d'entraînement. Cette veille se concentre sur la génération d'images et de vidéos, un domaine en évolution très rapide.
+    </p>
+
+    <!-- ===== DÉFINITION ===== -->
+    <div class="Experience_professionnelles fade-in">
+        <div class="date">Définition</div>
+        <div class="description">
+            <h3>Qu'est-ce que l'IA générative ?</h3>
+            <p>L'IA générative repose sur des modèles de deep learning entraînés sur des milliards d'exemples. Pour les images et vidéos, deux grandes architectures dominent :</p>
+        </div>
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">Diffusion models</strong> — le modèle apprend à "débruiter" une image aléatoire étape par étape jusqu'à obtenir une image cohérente avec le prompt (ex : Stable Diffusion, DALL·E 3)</li>
+                <li><strong style="color: var(--primary);">GAN (Generative Adversarial Networks)</strong> — deux réseaux s'affrontent : un générateur crée des images, un discriminateur tente de les distinguer du réel. Utilisés surtout pour les deepfakes et la synthèse faciale</li>
+                <li><strong style="color: var(--primary);">Transformers vidéo</strong> — adaptation des modèles de langage pour générer des séquences d'images cohérentes dans le temps (ex : Sora, Kling)</li>
+                <li>Le <strong style="color: var(--primary);">prompt</strong> est l'instruction textuelle (parfois visuelle) donnée au modèle pour guider la génération</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ===== OUTILS IMAGE ===== -->
+    <div class="Experience_professionnelles fade-in">
+        <div class="date">Outils — Génération d'images</div>
+        <div class="description">
+            <h3>Les principaux générateurs d'images</h3>
+            <p>Au-delà des outils les plus médiatisés, l'écosystème est très riche avec des outils spécialisés ou open source.</p>
+        </div>
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Outils grand public</div>
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">Midjourney v1</strong> <span style="color: var(--muted); font-size: 0.8rem;">(mars 2022)</span> — qualité artistique très élevée, accessible via Discord, utilisé par des designers professionnels. Dernière version : v6.1 (2024)</li>
+                <li><strong style="color: var(--primary);">DALL·E 3</strong> <span style="color: var(--muted); font-size: 0.8rem;">(octobre 2023)</span> — intégré à ChatGPT, très fidèle aux descriptions textuelles complexes</li>
+                <li><strong style="color: var(--primary);">Adobe Firefly</strong> <span style="color: var(--muted); font-size: 0.8rem;">(mars 2023, GA septembre 2023)</span> — conçu spécifiquement pour un usage commercial, entraîné sur des contenus sous licence Adobe</li>
+                <li><strong style="color: var(--primary);">Canva AI (Magic Media)</strong> <span style="color: var(--muted); font-size: 0.8rem;">(2023)</span> — génération d'images directement dans l'outil de design, accessible aux non-techniciens</li>
+            </ul>
+        </div>
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Outils plus spécialisés / moins connus</div>
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">Stable Diffusion</strong> <span style="color: var(--muted); font-size: 0.8rem;">(août 2022)</span> — open source, installable localement, très personnalisable via des modèles communautaires (LoRA, ControlNet)</li>
+                <li><strong style="color: var(--primary);">Leonardo.Ai</strong> <span style="color: var(--muted); font-size: 0.8rem;">(novembre 2022)</span> — orienté jeu vidéo et concept art, permet de créer ses propres modèles fine-tunés</li>
+                <li><strong style="color: var(--primary);">Ideogram</strong> <span style="color: var(--muted); font-size: 0.8rem;">(août 2023)</span> — spécialisé dans la génération de texte intégré aux images, point faible historique des autres outils</li>
+                <li><strong style="color: var(--primary);">Playground AI</strong> <span style="color: var(--muted); font-size: 0.8rem;">(2023)</span> — outil gratuit avec accès à plusieurs modèles, interface avancée de type Photoshop</li>
+                <li><strong style="color: var(--primary);">Flux (Black Forest Labs)</strong> <span style="color: var(--muted); font-size: 0.8rem;">(août 2024)</span> — modèle open source, concurrent direct de Stable Diffusion avec de meilleures performances sur les visages et le texte</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ===== OUTILS VIDÉO ===== -->
+    <div class="Experience_professionnelles fade-in">
+        <div class="date">Outils — Génération de vidéos</div>
+        <div class="description">
+            <h3>Les générateurs de vidéos par IA</h3>
+            <p>La génération vidéo est le secteur qui évolue le plus vite depuis 2024. Les durées, la cohérence temporelle et le réalisme progressent à grande vitesse.</p>
+        </div>
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Outils majeurs</div>
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">Sora</strong> <span style="color: var(--muted); font-size: 0.8rem;">(OpenAI — annoncé février 2024, accès public décembre 2024)</span> — génère des vidéos réalistes jusqu'à 1 minute avec une cohérence spatiale et temporelle inédite</li>
+                <li><strong style="color: var(--primary);">Runway Gen-3 Alpha</strong> <span style="color: var(--muted); font-size: 0.8rem;">(juin 2024)</span> — référence professionnelle pour la post-production, utilisé dans l'industrie cinématographique</li>
+                <li><strong style="color: var(--primary);">Kling AI</strong> <span style="color: var(--muted); font-size: 0.8rem;">(Kuaishou — juin 2024)</span> — concurrent chinois de Sora, performances très proches, disponible plus largement</li>
+                <li><strong style="color: var(--primary);">Pika Labs</strong> <span style="color: var(--muted); font-size: 0.8rem;">(novembre 2023)</span> — accessible, permet d'animer des images fixes ou de modifier des vidéos existantes</li>
+            </ul>
+        </div>
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Outils moins médiatisés</div>
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">Luma Dream Machine</strong> <span style="color: var(--muted); font-size: 0.8rem;">(juin 2024)</span> — génération vidéo rapide à partir de texte ou d'image, qualité du mouvement remarquable pour un outil gratuit</li>
+                <li><strong style="color: var(--primary);">Hailuo AI</strong> <span style="color: var(--muted); font-size: 0.8rem;">(MiniMax — octobre 2024)</span> — génère des vidéos très réalistes avec une bonne cohérence des personnages, très utilisé en Asie</li>
+                <li><strong style="color: var(--primary);">Stable Video Diffusion</strong> <span style="color: var(--muted); font-size: 0.8rem;">(novembre 2023)</span> — version open source de Stability AI pour l'animation vidéo, utilisable localement</li>
+                <li><strong style="color: var(--primary);">AnimateDiff</strong> <span style="color: var(--muted); font-size: 0.8rem;">(juillet 2023)</span> — extension de Stable Diffusion pour animer des images, très populaire dans la communauté open source</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ===== ENJEUX ===== -->
+    <div class="Experience_professionnelles fade-in">
+        <div class="date">Enjeux</div>
+        <div class="description">
+            <h3>Opportunités et risques</h3>
+            <p>L'IA générative image/vidéo soulève des questions importantes pour les créateurs, les entreprises et la société.</p>
+        </div>
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Opportunités</div>
+            <ul class="task-list">
+                <li>Démocratisation de la création visuelle : n'importe qui peut produire des visuels professionnels sans formation graphique</li>
+                <li>Gain de temps considérable pour les designers, marketeurs et développeurs (maquettes, illustrations, storyboards)</li>
+                <li>Nouvelles formes d'expression artistique et de narration visuelle</li>
+                <li>Accessibilité pour les petites structures qui n'ont pas de budget création</li>
+            </ul>
+        </div>
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Risques et dérives</div>
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">Deepfakes</strong> — création de vidéos réalistes de personnes réelles sans leur consentement (escroqueries, désinformation, pornographie non consentie)</li>
+                <li>Atteinte aux droits d'auteur — les modèles sont entraînés sur des œuvres sans accord des artistes originaux</li>
+                <li>Déstabilisation des métiers de la création (illustrateurs, photographes, motion designers)</li>
+                <li>Propagation de fausses informations visuelles à grande échelle</li>
+                <li>Biais dans les données d'entraînement reproduits dans les images générées</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ===== CADRE LÉGAL ===== -->
+    <div class="Experience_professionnelles fade-in">
+        <div class="date">Cadre légal</div>
+        <div class="description">
+            <h3>Lois et réglementations récentes</h3>
+            <p>Face à l'essor rapide de ces technologies, les législateurs européens et internationaux ont commencé à encadrer leur usage.</p>
+        </div>
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">Europe</div>
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">AI Act (Union Européenne, 2024)</strong> — premier cadre légal mondial complet sur l'IA. Les systèmes d'IA sont classés par niveau de risque. Les générateurs d'images/vidéos "grand public" sont en risque limité mais doivent obligatoirement indiquer que le contenu est généré par IA (watermarking)</li>
+                <li>L'AI Act interdit explicitement les deepfakes non consentis et impose leur signalement clair au public</li>
+                <li>Les modèles d'IA à usage général (GPAI) comme GPT-4 ou Gemini doivent publier un résumé des données d'entraînement utilisées</li>
+                <li><strong style="color: var(--primary);">RGPD</strong> — s'applique aux données personnelles utilisées pour entraîner les modèles, notamment les photos de personnes réelles</li>
+            </ul>
+        </div>
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <div class="task-label">France & international</div>
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">Loi SREN (France, 2024)</strong> — loi pour sécuriser et réguler l'espace numérique : obligation de signaler les deepfakes pornographiques, renforcement des sanctions</li>
+                <li>En France, créer ou diffuser un deepfake sans consentement est punissable de 2 ans de prison et 60 000 € d'amende (article 226-8 du Code pénal, renforcé en 2024)</li>
+                <li><strong style="color: var(--primary);">Copyright et IA (États-Unis)</strong> — le Copyright Office américain a précisé en 2023 qu'une œuvre entièrement générée par IA sans intervention humaine significative n'est pas protégeable par le droit d'auteur</li>
+                <li>Plusieurs procès en cours contre OpenAI, Stability AI et Midjourney pour utilisation d'œuvres sans licence lors de l'entraînement des modèles</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ===== SOURCES ===== -->
+    <div class="Experience_professionnelles fade-in">
+        <div class="date">Sources</div>
+        <div class="description">
+            <h3>Sources de veille utilisées</h3>
+            <p>Pour suivre un domaine qui évolue aussi vite, il est essentiel de diversifier ses sources entre médias généralistes tech, publications spécialisées et communautés de pratique.</p>
+        </div>
+        <div class="stage-tasks" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);">
+            <ul class="task-list">
+                <li><strong style="color: var(--primary);">Futurism & The Verge</strong> — actualités IA grand public, annonces des grands modèles</li>
+                <li><strong style="color: var(--primary);">Hugging Face Blog</strong> — publications techniques sur les nouveaux modèles open source</li>
+                <li><strong style="color: var(--primary);">Papers With Code</strong> — suivi des dernières recherches académiques en IA générative</li>
+                <li><strong style="color: var(--primary);">Reddit r/StableDiffusion & r/midjourney</strong> — communautés de pratique, retours d'expérience utilisateurs</li>
+                <li><strong style="color: var(--primary);">Légifrance & Journal officiel de l'UE</strong> — textes officiels de l'AI Act et des lois françaises</li>
+                <li><strong style="color: var(--primary);">CNIL</strong> — publications sur IA et protection des données personnelles</li>
+            </ul>
+        </div>
+
+        <div class="tech-stack">
+            <span class="tech-tag">IA Générative</span>
+            <span class="tech-tag">Diffusion Models</span>
+            <span class="tech-tag">Deepfake</span>
+            <span class="tech-tag">AI Act 2024</span>
+            <span class="tech-tag">Loi SREN</span>
+            <span class="tech-tag">Open Source</span>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p><a href="#">LinkedIn</a> &nbsp;·&nbsp; <a href="#">GitHub</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
