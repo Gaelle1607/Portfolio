@@ -29,3 +29,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
     bars.forEach(bar => barObserver.observe(bar));
 });
+
+// Fonctions pour le modal du CV
+function openCVModal() {
+    document.getElementById('cvModal').style.display = 'flex';
+}
+
+function closeCVModal() {
+    document.getElementById('cvModal').style.display = 'none';
+}
+
+// Fermer le modal en cliquant en dehors
+window.onclick = function(event) {
+    const modal = document.getElementById('cvModal');
+    if (event.target === modal) {
+        modal.style.display = 'none';
+    }
+};

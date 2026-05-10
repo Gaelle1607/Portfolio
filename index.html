@@ -112,7 +112,7 @@
 </div>
 
 <div class="lien" style="justify-content: center;">
-    <a href="CV - Gaelle Pidoux.pdf" class="nav-link" target="_blank">Mon CV</a>
+    <a href="#" class="nav-link cv-link" onclick="openCVModal()">Mon CV</a>
 </div>
 
 <div class="lien" style="justify-content: center;">
@@ -128,9 +128,17 @@
     <p style="margin-top: 6px;">
         <a href="https://www.linkedin.com/in/ton-profil" target="_blank">LinkedIn</a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/ton-profil" target="_blank">GitHub</a>
+        <a href="https://github.com/Gaelle1607?tab=repositories" target="_blank">GitHub</a>
     </p>
 </footer>
+
+<!-- Modal pour le CV -->
+<div id="cvModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeCVModal()">&times;</span>
+        <iframe src="CV - Gaelle Pidoux.pdf#toolbar=0&navpanes=0&scrollbar=0" width="100%" height="600px"></iframe>
+    </div>
+</div>
 
 <script src="script.js"></script>
 </body>
